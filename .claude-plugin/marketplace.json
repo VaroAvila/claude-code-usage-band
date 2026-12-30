@@ -1,0 +1,6 @@
+{
+  "name": "usage-band",
+  "description": "Your Claude Code usage, always visible above the prompt",
+  "owner": { "name": "VaroAvila" },
+  "plugins": [{ "name": "usage-band", "source": "./" }]
+}

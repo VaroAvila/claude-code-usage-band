@@ -1,0 +1,8 @@
+{
+  "name": "usage-band",
+  "version": "0.1.0",
+  "description": "Shows the context, session and weekly usage of Claude Code above the prompt, with the time left until each limit resets",
+  "author": { "name": "VaroAvila" },
+  "repository": "https://github.com/VaroAvila/claude-code-usage-band",
+  "license": "MIT"
+}
